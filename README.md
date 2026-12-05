@@ -1,4 +1,4 @@
-<a href="https://aarsh.tech"><img src="assets/banner.svg" alt="Pixel dusk banner" width="100%"></a>
+<a href="https://aarsh.tech"><img src="assets/banner-v2.svg" alt="Pixel dusk banner" width="100%"></a>
 
 I build web apps and developer tools, train ML models, and like going low-level with C, ARM64 assembly, and OpenGL.
 
