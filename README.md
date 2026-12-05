@@ -1,19 +1,26 @@
 <a href="https://aarsh.tech"><img src="assets/banner-v2.svg" alt="Pixel dusk banner" width="100%"></a>
 
-I build web apps and developer tools, train ML models, and like going low-level with C, ARM64 assembly, and OpenGL.
+I build full-stack web apps and 3D reconstruction pipelines that turn phone videos into Gaussian splats. With [Voxelis](https://voxelis.in/) I ship GPU pipelines on AWS and Modal. I also build AI-assisted tools for classrooms and clinics, and like going low-level with C, ARM64 assembly, and OpenGL.
 
 **[aarsh.tech](https://aarsh.tech/)**&nbsp;&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/aarsh-joshi-3b40373aa/)&nbsp;&nbsp;&nbsp;[Email](mailto:aarshjozhi@gmail.com)
 
-### Projects
+### 3D reconstruction ([Voxelis](https://github.com/voxelis-org))
 
 | | |
 |:--|:--|
-| [**LabSync**](https://github.com/Aazhs/labsync) | Browser IDE for programming labs that classifies student errors live and gives the professor a help queue. [Live](https://labsync-six.vercel.app) |
+| [**Revenant**](https://github.com/voxelis-org/revenant) | Git for places. Film a space twice on a phone and see what changed in 3D: each video becomes a Gaussian splat commit, both are aligned in one coordinate system, and additions and removals are marked. Runs on a local NVIDIA GPU or on Modal. Kiroween 2026. [Showcase](https://revenant.voxelis.in/showcase/) |
+| [**Splattr**](https://github.com/voxelis-org/Voxelis-Kiroween) | Turns a phone walkthrough into a 3D splat tour you can explore, download, and share. COLMAP, MoGe depth, and gsplat on per-job AWS GPU workers, viewed in PlayCanvas. Kiroween 2026. [Live](https://splattr.voxelis.in/) |
+
+### Web and AI
+
+| | |
+|:--|:--|
+| [**LabSync**](https://github.com/Aazhs/labsync) | Browser IDE for college programming labs. Sorts student errors into syntax, logic, or conceptual as they happen, gives Socratic AI hints, and shows the professor a help queue with the diagnosis attached. Built for SIH 2025. [Live](https://labsync-six.vercel.app) |
+| **MediKiosk** | Voice and touch kiosk that takes patient history at clinics. Built for SIH 2026. [Live](https://medickiosk.in/) |
 | [**RoofToGrid**](https://github.com/Aazhs/RoofToGrid) | Rooftop solar planner: system sizing, installer quote comparison, subsidy calculator. [Live](https://roof-to-grid.vercel.app) |
-| **MediKiosk** | Voice and touch patient-history kiosk for clinics, built for SIH 2026. [Live](https://medickiosk.in/) |
-| [**The Citadel**](https://github.com/Aazhs/TheCitadel) | Discord bot for a competitive programming community. Async Python, Postgres. |
-| [**LockInApp**](https://github.com/Aazhs/LockInApp) | Local-first web usage tracker with AI-scored focus and daily email reports. |
-| [**SpotiMirror**](https://github.com/Aazhs/SpotiMirror) | Anonymous world map of live Spotify listening. |
+| [**LockInApp**](https://github.com/Aazhs/LockInApp) | Local-first browser usage tracker with Zen and Safari extensions, AI-scored focus, and a daily accountability email. |
+| [**The Citadel**](https://github.com/Aazhs/TheCitadel) | Discord bot for a competitive programming community: Codeforces profiles, contest reminders, weekly events. Async Python, Postgres. |
+| [**SpotiMirror**](https://github.com/Aazhs/SpotiMirror) | Anonymous world map of live Spotify listening. [Live](https://spoti-mirror.vercel.app) |
 
 ### Stack
 
@@ -21,5 +28,6 @@ I build web apps and developer tools, train ML models, and like going low-level 
 |:--|:--|
 | Languages | C++, C, Python, TypeScript, SQL, Bash |
 | Web | React, Next.js, FastAPI, Postgres, Supabase |
-| ML | PyTorch, ONNX, OpenCV |
-| Tools | Linux, Docker, Git, OpenGL |
+| 3D and ML | COLMAP, gsplat, PlayCanvas, PyTorch, ONNX, OpenCV |
+| Cloud | AWS, Modal, Docker |
+| Tools | Linux, Git, OpenGL |
