@@ -4,17 +4,12 @@ I build full-stack web apps and 3D reconstruction pipelines that turn phone vide
 
 **[aarsh.tech](https://aarsh.tech/)**&nbsp;&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/aarsh-joshi-3b40373aa/)&nbsp;&nbsp;&nbsp;[Email](mailto:aarshjozhi@gmail.com)
 
-### 3D reconstruction ([Voxelis](https://github.com/voxelis-org))
+### Projects
 
 | | |
 |:--|:--|
-| [**Revenant**](https://github.com/voxelis-org/revenant) | Git for places. Film a space twice on a phone and see what changed in 3D: each video becomes a Gaussian splat commit, both are aligned in one coordinate system, and additions and removals are marked. Runs on a local NVIDIA GPU or on Modal. Kiroween 2026. [Showcase](https://revenant.voxelis.in/showcase/) |
-| [**Splattr**](https://github.com/voxelis-org/Voxelis-Kiroween) | Turns a phone walkthrough into a 3D splat tour you can explore, download, and share. COLMAP, MoGe depth, and gsplat on per-job AWS GPU workers, viewed in PlayCanvas. Kiroween 2026. [Live](https://splattr.voxelis.in/) |
-
-### Web and AI
-
-| | |
-|:--|:--|
+| [**Splattr**](https://github.com/voxelis-org/Voxelis-Kiroween) | Turns a phone walkthrough into a 3D splat tour you can explore, download, and share. COLMAP, MoGe depth, and gsplat on per-job AWS GPU workers, viewed in PlayCanvas. Built with [Voxelis](https://github.com/voxelis-org) for Kiroween 2026. [Live](https://splattr.voxelis.in/) |
+| [**Revenant**](https://github.com/voxelis-org/revenant) | Git for places. Film a space twice on a phone and see what changed in 3D: each video becomes a Gaussian splat commit, both are aligned in one coordinate system, and additions and removals are marked. Runs on a local NVIDIA GPU or on Modal. Built with [Voxelis](https://github.com/voxelis-org) for Kiroween 2026. [Showcase](https://revenant.voxelis.in/showcase/) |
 | [**LabSync**](https://github.com/Aazhs/labsync) | Browser IDE for college programming labs. Sorts student errors into syntax, logic, or conceptual as they happen, gives Socratic AI hints, and shows the professor a help queue with the diagnosis attached. Built for SIH 2025. [Live](https://labsync-six.vercel.app) |
 | **MediKiosk** | Voice and touch kiosk that takes patient history at clinics. Built for SIH 2026. [Live](https://medickiosk.in/) |
 | [**RoofToGrid**](https://github.com/Aazhs/RoofToGrid) | Rooftop solar planner: system sizing, installer quote comparison, subsidy calculator. [Live](https://roof-to-grid.vercel.app) |
@@ -27,7 +22,8 @@ I build full-stack web apps and 3D reconstruction pipelines that turn phone vide
 | | |
 |:--|:--|
 | Languages | C++, C, Python, TypeScript, SQL, Bash |
-| Web | React, Next.js, FastAPI, Postgres, Supabase |
+| Web | React, Next.js, Node.js, FastAPI |
+| Databases | Postgres, Supabase, SQLite, SQLAlchemy |
 | 3D and ML | COLMAP, gsplat, PlayCanvas, PyTorch, ONNX, OpenCV |
-| Cloud | AWS, Modal, Docker |
+| Cloud | AWS, Modal, Vercel, Docker |
 | Tools | Linux, Git, OpenGL |
