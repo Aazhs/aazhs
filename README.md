@@ -6,8 +6,6 @@ I build full-stack web apps and 3D reconstruction pipelines that turn phone vide
 
 ### Projects
 
-| | |
-|:--|:--|
 | [**Splattr**](https://github.com/voxelis-org/Voxelis-Kiroween) | Turns a phone walkthrough into a 3D splat tour you can explore, download, and share. COLMAP, MoGe depth, and gsplat on per-job AWS GPU workers, viewed in PlayCanvas. Built with [Voxelis](https://github.com/voxelis-org) for Kiroween 2026. [Live](https://splattr.voxelis.in/) |
 | [**Revenant**](https://github.com/voxelis-org/revenant) | Git for places. Film a space twice on a phone and see what changed in 3D: each video becomes a Gaussian splat commit, both are aligned in one coordinate system, and additions and removals are marked. Runs on a local NVIDIA GPU or on Modal. Built with [Voxelis](https://github.com/voxelis-org) for Kiroween 2026. [Showcase](https://revenant.voxelis.in/showcase/) |
 | [**MediKiosk**](https://medickiosk.in/) | Voice and touch kiosk that takes patient history at clinics. [Live](https://medickiosk.in/) |
